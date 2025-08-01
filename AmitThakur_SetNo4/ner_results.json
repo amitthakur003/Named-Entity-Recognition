@@ -1,0 +1,268 @@
+[
+  {
+    "text": "Apple CEO Tim Cook announced new products at the headquarters in Cupertino, California.",
+    "entities": [
+      {
+        "text": "Cook",
+        "label": "B-org",
+        "start": 14,
+        "end": 18
+      },
+      {
+        "text": "new",
+        "label": "B-geo",
+        "start": 29,
+        "end": 32
+      },
+      {
+        "text": ",",
+        "label": "B-org",
+        "start": 74,
+        "end": 75
+      },
+      {
+        "text": "California.",
+        "label": "B-per",
+        "start": 76,
+        "end": 87
+      }
+    ]
+  },
+  {
+    "text": "Microsoft's Bill Gates visited New York City for a technology conference.",
+    "entities": [
+      {
+        "text": "Microsoft",
+        "label": "B-geo",
+        "start": 0,
+        "end": 9
+      },
+      {
+        "text": "Bill",
+        "label": "B-per",
+        "start": 12,
+        "end": 16
+      },
+      {
+        "text": "Gates",
+        "label": "B-per",
+        "start": 17,
+        "end": 22
+      },
+      {
+        "text": "York",
+        "label": "B-tim",
+        "start": 35,
+        "end": 39
+      },
+      {
+        "text": "City for a",
+        "label": "B-per",
+        "start": 40,
+        "end": 50
+      }
+    ]
+  },
+  {
+    "text": "Google's Sundar Pichai spoke at the annual meeting in San Francisco.",
+    "entities": [
+      {
+        "text": "Google",
+        "label": "B-org",
+        "start": 0,
+        "end": 6
+      },
+      {
+        "text": "Pichai",
+        "label": "B-gpe",
+        "start": 16,
+        "end": 22
+      },
+      {
+        "text": "spoke at",
+        "label": "B-org",
+        "start": 23,
+        "end": 31
+      }
+    ]
+  },
+  {
+    "text": "Tesla CEO Elon Musk tweeted about the company's new factory in Austin, Texas.",
+    "entities": [
+      {
+        "text": "Elon Musk tweeted",
+        "label": "B-org",
+        "start": 10,
+        "end": 27
+      },
+      {
+        "text": "new",
+        "label": "B-geo",
+        "start": 48,
+        "end": 51
+      },
+      {
+        "text": "Texas",
+        "label": "B-gpe",
+        "start": 71,
+        "end": 76
+      }
+    ]
+  },
+  {
+    "text": "Amazon founder Jeff Bezos discussed e-commerce trends in Seattle, Washington.",
+    "entities": [
+      {
+        "text": "Amazon founder Jeff",
+        "label": "B-org",
+        "start": 0,
+        "end": 19
+      },
+      {
+        "text": ",",
+        "label": "B-org",
+        "start": 64,
+        "end": 65
+      },
+      {
+        "text": "Washington.",
+        "label": "B-per",
+        "start": 66,
+        "end": 77
+      }
+    ]
+  },
+  {
+    "text": "Facebook's Mark Zuckerberg attended a conference in London, England.",
+    "entities": [
+      {
+        "text": "Mark",
+        "label": "B-org",
+        "start": 11,
+        "end": 15
+      },
+      {
+        "text": "Zuckerberg",
+        "label": "B-per",
+        "start": 16,
+        "end": 26
+      },
+      {
+        "text": "London",
+        "label": "B-per",
+        "start": 52,
+        "end": 58
+      },
+      {
+        "text": ",",
+        "label": "B-org",
+        "start": 58,
+        "end": 59
+      },
+      {
+        "text": "England.",
+        "label": "B-org",
+        "start": 60,
+        "end": 68
+      }
+    ]
+  },
+  {
+    "text": "Netflix CEO Reed Hastings announced new streaming features in Los Angeles.",
+    "entities": [
+      {
+        "text": "Netflix",
+        "label": "B-geo",
+        "start": 0,
+        "end": 7
+      },
+      {
+        "text": "CEO",
+        "label": "B-org",
+        "start": 8,
+        "end": 11
+      },
+      {
+        "text": "new streaming features",
+        "label": "B-per",
+        "start": 36,
+        "end": 58
+      },
+      {
+        "text": "Los",
+        "label": "B-org",
+        "start": 62,
+        "end": 65
+      }
+    ]
+  },
+  {
+    "text": "Twitter's Jack Dorsey spoke about social media trends in San Francisco.",
+    "entities": [
+      {
+        "text": "Twitter",
+        "label": "B-org",
+        "start": 0,
+        "end": 7
+      },
+      {
+        "text": "Dorsey",
+        "label": "B-per",
+        "start": 15,
+        "end": 21
+      },
+      {
+        "text": "spoke about",
+        "label": "B-org",
+        "start": 22,
+        "end": 33
+      }
+    ]
+  },
+  {
+    "text": "Uber CEO Dara Khosrowshahi announced new features in New York City.",
+    "entities": [
+      {
+        "text": "Uber",
+        "label": "B-org",
+        "start": 0,
+        "end": 4
+      },
+      {
+        "text": "CEO",
+        "label": "B-org",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "text": "new features in",
+        "label": "B-per",
+        "start": 37,
+        "end": 52
+      },
+      {
+        "text": "City.",
+        "label": "B-per",
+        "start": 62,
+        "end": 67
+      }
+    ]
+  },
+  {
+    "text": "Airbnb's Brian Chesky discussed travel trends in Paris, France.",
+    "entities": [
+      {
+        "text": "Brian",
+        "label": "B-gpe",
+        "start": 9,
+        "end": 14
+      },
+      {
+        "text": "France.",
+        "label": "B-per",
+        "start": 56,
+        "end": 63
+      }
+    ]
+  }
+]
